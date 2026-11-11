@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The CV of Lilia Awad, a Creative Industries Management student in Berlin with experience in hospitality, events, art, and fashion.">
+  <meta name="theme-color" content="#160d24">
+  <title>Lilia Awad | CV</title>
+  <style>
+    :root {
+      --ink: #fffaff;
+      --muted: #d3c9df;
+      --accent: #c4a0ff;
+      --paper: #160d24;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-snap-type: y mandatory;
+    }
+
+    body {
+      position: relative;
+      isolation: isolate;
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 82% 32%, #48266780 0, transparent 38%),
+        radial-gradient(ellipse at 12% 85%, #30174780 0, transparent 42%),
+        var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    body::before,
+    body::after {
+      position: fixed;
+      z-index: -1;
+      content: "";
+      pointer-events: none;
+    }
+
+    body::before {
+      inset: 0;
+      opacity: 0.7;
+      background-image:
+        radial-gradient(1px 1px at 12% 22%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 78% 16%, #f4dfff 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 89% 72%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 30% 82%, #e8caff 50%, transparent 100%),
+        radial-gradient(1px 1px at 56% 48%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 8% 62%, #e8caff 50%, transparent 100%),
+        radial-gradient(1px 1px at 21% 9%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 43% 17%, #e8caff 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 67% 31%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 96% 43%, #f4dfff 50%, transparent 100%),
+        radial-gradient(1px 1px at 15% 48%, #fff 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 38% 62%, #e8caff 50%, transparent 100%),
+        radial-gradient(1px 1px at 72% 58%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 53% 91%, #f4dfff 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 92% 93%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 3% 96%, #e8caff 50%, transparent 100%);
+      animation: star-twinkle 4s ease-in-out infinite alternate;
+    }
+
+    body::after {
+      top: 18%;
+      right: 14%;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow:
+        0 0 8px 2px #e8caff,
+        -35vw 35vh 0 -2px #fff,
+        -35vw 35vh 8px 0 #e8caff,
+        -12vw 66vh 0 -2px #fff,
+        -12vw 66vh 8px 0 #e8caff,
+        18vw 48vh 0 -2px #fff,
+        18vw 48vh 8px 0 #e8caff,
+        -26vw 12vh 0 -2px #fff,
+        -26vw 12vh 8px 0 #e8caff,
+        31vw 78vh 0 -2px #fff,
+        31vw 78vh 8px 0 #e8caff,
+        -42vw 83vh 0 -2px #fff,
+        -42vw 83vh 8px 0 #e8caff,
+        42vw 19vh 0 -2px #fff,
+        42vw 19vh 8px 0 #e8caff;
+      animation: sparkle 3s ease-in-out infinite alternate;
+    }
+
+    .lace-texture {
+      position: fixed;
+      z-index: -1;
+      inset: 0;
+      background: url("images/black-lace.svg") repeat;
+      background-size: 240px 240px;
+      opacity: 0.58;
+      pointer-events: none;
+    }
+
+    @keyframes star-twinkle {
+      from { opacity: 0.4; }
+      to { opacity: 0.9; }
+    }
+
+    @keyframes sparkle {
+      from { opacity: 0.35; transform: scale(0.7); }
+      to { opacity: 1; transform: scale(1.15); }
+    }
+
+    .page {
+      width: min(1100px, 90%);
+      margin: 0 auto;
+      perspective: 1600px;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 0;
+      border-bottom: 1px solid #d6b8f326;
+    }
+
+    .logo {
+      color: var(--ink);
+      font-size: 1.2rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .navigation {
+      display: flex;
+      gap: 24px;
+    }
+
+    .navigation a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .navigation a:hover {
+      color: #fff;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 1;
+      padding: 10px 14px;
+      transform: translateY(-160%);
+      border-radius: 8px;
+      color: #160d24;
+      background: #fff;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      align-items: center;
+      gap: 48px;
+      min-height: 78svh;
+      padding: 48px 0 80px;
+      scroll-margin-top: 20px;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      transform-style: preserve-3d;
+    }
+
+    .content-section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 78svh;
+      margin: 28px 0;
+      padding: clamp(32px, 6vw, 72px);
+      border: 1px solid #d6b8f34a;
+      border-radius: 28px;
+      background: linear-gradient(145deg, #21152fd9, #160d24df 72%);
+      box-shadow: 0 18px 50px #08040d40, inset 0 1px #ffffff12;
+      scroll-margin-top: 20px;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      transform-style: preserve-3d;
+    }
+
+    .section-heading {
+      margin: 0 0 14px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+    }
+
+    .section-intro {
+      max-width: 680px;
+      margin: 0 0 30px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .interest-grid,
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .info-card {
+      padding: 24px;
+      border: 1px solid #d6b8f34a;
+      border-radius: 18px;
+      background: #ffffff0b;
+      box-shadow: inset 0 1px #ffffff12;
+    }
+
+    .info-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+    }
+
+    .info-card p,
+    .info-card li {
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .info-card p {
+      margin: 0;
+    }
+
+    .info-card ul {
+      margin: 14px 0 0;
+      padding-left: 20px;
+    }
+
+    .info-card .meta {
+      margin-bottom: 8px;
+      color: #d4b7ff;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    .education-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .education-item {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      padding: 18px 20px;
+      border-left: 2px solid #a574ec;
+      border-radius: 0 12px 12px 0;
+      background: #ffffff0b;
+    }
+
+    .education-item strong {
+      color: #d4b7ff;
+    }
+
+    .education-item span {
+      color: var(--muted);
+    }
+
+    .skills-line {
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .skills-line strong {
+      color: var(--ink);
+    }
+
+    .eyebrow {
+      color: #d4b7ff;
+      font-size: 0.9rem;
+      font-weight: bold;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 650px;
+      margin: 16px 0;
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      line-height: 1.05;
+    }
+
+    .intro {
+      max-width: 520px;
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 8px;
+      color: white;
+      background: #8d5bd6;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+      font: inherit;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #a574ec;
+    }
+
+    .button-secondary {
+      margin-left: 10px;
+      border: 1px solid #d6b8f36b;
+      background: transparent;
+    }
+
+    .button-secondary:hover {
+      background: #ffffff12;
+    }
+
+    .profile-card {
+      display: grid;
+      place-items: center;
+      padding: 14px;
+      border: 1px solid #d6b8f34a;
+      border-radius: 24px;
+      background: #ffffff0b;
+      box-shadow: 0 18px 50px #08040d60, inset 0 1px #ffffff12;
+      backdrop-filter: blur(8px);
+      text-align: center;
+    }
+
+    .profile-card > div {
+      width: 100%;
+    }
+
+    .profile-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 16px;
+      object-fit: cover;
+    }
+
+    .profile-card p {
+      margin: 14px 0 2px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .site-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 24px 0 32px;
+      border-top: 1px solid #d6b8f326;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .site-footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .site-footer a:hover {
+      color: var(--ink);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+        scroll-snap-type: none;
+      }
+
+      body::before,
+      body::after {
+        animation: none;
+      }
+    }
+
+    @supports (animation-timeline: view()) {
+      .hero,
+      .content-section {
+        animation: section-focus linear both;
+        animation-timeline: view();
+        animation-range: entry 0% exit 100%;
+      }
+
+      @keyframes section-focus {
+        0% {
+          opacity: 0.78;
+          transform-origin: center bottom;
+          transform: rotateX(-12deg) translateY(2.5%) scale(0.97);
+        }
+
+        32%,
+        68% {
+          opacity: 1;
+          transform-origin: center center;
+          transform: rotateX(0) translateY(0) scale(1);
+        }
+
+        100% {
+          opacity: 0.78;
+          transform-origin: center top;
+          transform: rotateX(12deg) translateY(-2.5%) scale(0.97);
+        }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero,
+      .content-section {
+        animation: none !important;
+        transform: none !important;
+      }
+
+      html {
+        scroll-snap-type: none;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .site-header {
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .navigation {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px 16px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-top: 32px;
+      }
+
+      .profile-card {
+        min-height: 260px;
+      }
+
+      .education-item span {
+        flex-basis: 100%;
+      }
+
+      .interest-grid,
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .content-section {
+        min-height: 70svh;
+        margin: 18px 0;
+        padding: 32px 24px;
+      }
+
+      .site-footer {
+        flex-direction: column;
+      }
+    }
+
+    @media print {
+      :root {
+        --ink: #211a2a;
+        --muted: #514a58;
+      }
+
+      @page {
+        margin: 16mm;
+      }
+
+      body {
+        color: var(--ink);
+        background: #fff;
+        font-size: 10pt;
+        scroll-behavior: auto;
+      }
+
+      body::before,
+      body::after,
+      .lace-texture,
+      .site-header,
+      .skip-link,
+      .button,
+      .site-footer {
+        display: none !important;
+      }
+
+      .page {
+        width: 100%;
+      }
+
+      .hero {
+        grid-template-columns: 1.4fr 0.6fr;
+        gap: 24px;
+        min-height: 0;
+        padding: 0 0 20px;
+      }
+
+      h1 {
+        margin-top: 8px;
+        font-size: 32pt;
+      }
+
+      .intro {
+        font-size: 11pt;
+      }
+
+      .profile-card,
+      .info-card,
+      .education-item {
+        color: var(--ink);
+        border-color: #d7d0de;
+        background: #fff;
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .profile-photo {
+        max-height: 180px;
+      }
+
+      .content-section {
+        min-height: 0;
+        margin: 16px 0;
+        padding: 20px 0;
+        border-color: #d7d0de;
+        border-radius: 0;
+        background: #fff;
+        transform: none !important;
+        opacity: 1 !important;
+        break-inside: avoid;
+      }
+
+      .hero {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+
+      .eyebrow,
+      .info-card .meta,
+      .education-item strong {
+        color: #684493;
+      }
+
+      .section-intro,
+      .info-card p,
+      .info-card li,
+      .education-item span,
+      .skills-line {
+        color: var(--muted);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="lace-texture" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="logo" href="#home">Lilia Awad</a>
+
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#home">Profile</a>
+        <a href="#interests">Interests</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">Creative industries management · Berlin</p>
+          <h1 id="hero-title">Lilia Awad</h1>
+          <p class="intro" id="about">
+            Creative Industries Management student at SRH Berlin, interested
+            in art, fashion, and culture. I bring ideas to life through creative
+            projects, events, and marketing.
+          </p>
+          <a class="button" href="mailto:leliaawad62@gmail.com">Email me</a>
+          <button class="button button-secondary" type="button" onclick="window.print()">Print / save as PDF</button>
+        </div>
+
+        <aside class="profile-card" aria-label="A little about me">
+          <div>
+            <img class="profile-photo" src="images/lilia-awad.png" alt="Lilia taking a selfie">
+            <p>Creative Industries Management student in Berlin</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="content-section" aria-labelledby="interests-title" id="interests">
+        <p class="eyebrow">What inspires me</p>
+        <h2 class="section-heading" id="interests-title">Creative interests</h2>
+        <p class="section-intro">
+          I'm curious about the ideas, people, and business behind creative
+          culture—and how they can come together in memorable experiences.
+        </p>
+        <div class="interest-grid">
+          <article class="info-card">
+            <h3>Art &amp; galleries</h3>
+            <p>
+              Exploring Berlin's gallery scene and learning more about the
+              creative and commercial sides of the art market.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Fashion &amp; creative projects</h3>
+            <p>
+              From fashion-focused coursework to independently organizing and
+              running a fashion show, I love taking ideas from concept to reality.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Events &amp; marketing</h3>
+            <p>
+              Supporting social media for events and contributing ideas to
+              marketing strategies, including work with Berlin Amano Group.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="experience-title" id="experience">
+        <p class="eyebrow">What I've been doing</p>
+        <h2 class="section-heading" id="experience-title">Experience</h2>
+        <div class="experience-grid">
+          <article class="info-card">
+            <p class="meta">Sep 2025 – Mar 2026</p>
+            <h3>Zeitraum Kaffee</h3>
+            <p>
+              Built hands-on café service experience in a fast-paced,
+              customer-focused environment.
+            </p>
+          </article>
+          <article class="info-card">
+            <p class="meta">Apr 2024 – Sep 2025</p>
+            <h3>Maracay Coffee</h3>
+            <p>
+              Prepared and served coffee, supported customers, and helped with
+              the day-to-day running of a busy café.
+            </p>
+          </article>
+          <article class="info-card">
+            <p class="meta">Creative experience</p>
+            <h3>Art, galleries &amp; fashion</h3>
+            <p>
+              Completed an art-market course and a two-week internship at
+              Galerie Deschler, alongside AP Art and independent fashion-show
+              production.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="education-title" id="education">
+        <p class="eyebrow">My background</p>
+        <h2 class="section-heading" id="education-title">Education</h2>
+        <div class="education-list">
+          <div class="education-item">
+            <strong>2025 – Present</strong>
+            <span>SRH Berlin · Creative Industries Management</span>
+          </div>
+          <div class="education-item">
+            <strong>2024</strong>
+            <span>Abitur</span>
+          </div>
+          <div class="education-item">
+            <strong>2022</strong>
+            <span>Mittlerer Schulabschluss (MSA)</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="skills-title" id="skills">
+        <p class="eyebrow">A few things I bring</p>
+        <h2 class="section-heading" id="skills-title">Skills &amp; languages</h2>
+        <p class="skills-line">
+          <strong>Creative &amp; professional:</strong> Creative project
+          organization · Customer service · Event support · Social media
+          marketing · Marketing strategy
+        </p>
+        <p class="skills-line">
+          <strong>Languages:</strong> German (fluent) · English (fluent) · Arabic (fluent)
+        </p>
+      </section>
+
+      <section class="content-section" aria-labelledby="contact-title" id="contact">
+        <p class="eyebrow">Let's connect</p>
+        <h2 class="section-heading" id="contact-title">Contact</h2>
+        <p class="section-intro">
+          Have a project or opportunity in mind? I'd love to hear from you.
+        </p>
+        <a class="button" href="mailto:leliaawad62@gmail.com">leliaawad62@gmail.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© Lilia Awad</span>
+      <a href="mailto:leliaawad62@gmail.com">leliaawad62@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
