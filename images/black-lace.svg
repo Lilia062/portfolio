@@ -1,59 +1,66 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
   <defs>
-    <pattern id="net" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <path d="M0 0H16M0 0V16" fill="none" stroke="#050308" stroke-opacity=".72" stroke-width="1.25"/>
-      <circle cx="0" cy="0" r="1.8" fill="#050308"/>
+    <pattern id="net" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0H18M0 0V18" fill="none" stroke="#08060b" stroke-opacity=".48" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#08060b" fill-opacity=".72"/>
     </pattern>
-    <g id="petal" fill="none" stroke="#050308" stroke-linecap="round">
-      <path d="M0 0C-9-8-12-17-7-24C-2-29 3-27 4-21C5-15 2-7 0 0Z" fill="#08050b" fill-opacity=".72" stroke-width="1.5"/>
-      <path d="M-1-3C-3-10-5-17-5-21" stroke="#897b91" stroke-opacity=".42" stroke-width=".8"/>
+    <g id="leaf" stroke="#08060b" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0C-18-5-27-19-24-31C-10-29-1-18 0 0Z" fill="#08060b" fill-opacity=".74" stroke-width="1.5"/>
+      <path d="M-1-2C-10-11-17-20-22-28M-14-16l9-1m1 8 8-2" fill="none" stroke="#c0bfbc" stroke-opacity=".4" stroke-width="1"/>
     </g>
-    <g id="flower" fill="none" stroke="#050308" stroke-linecap="round">
-      <circle r="35" stroke-opacity=".88" stroke-width="2"/>
-      <circle r="27" stroke-opacity=".62" stroke-width="1.1"/>
-      <g>
-        <use href="#petal"/>
-        <use href="#petal" transform="rotate(30)"/>
-        <use href="#petal" transform="rotate(60)"/>
-        <use href="#petal" transform="rotate(90)"/>
-        <use href="#petal" transform="rotate(120)"/>
-        <use href="#petal" transform="rotate(150)"/>
-        <use href="#petal" transform="rotate(180)"/>
-        <use href="#petal" transform="rotate(210)"/>
-        <use href="#petal" transform="rotate(240)"/>
-        <use href="#petal" transform="rotate(270)"/>
-        <use href="#petal" transform="rotate(300)"/>
-        <use href="#petal" transform="rotate(330)"/>
+    <g id="blossom" stroke="#08060b" stroke-linejoin="round">
+      <g fill="#08060b" fill-opacity=".76" stroke-width="1.5">
+        <path d="M0 0C-12-9-18-20-12-28C-6-35 2-31 2-23C11-31 19-25 16-16C26-18 30-8 22-2C32 5 27 15 18 14C19 25 8 29 2 20C-5 30-17 26-15 16C-26 16-29 5-20-1C-27-10-20-19-11-15Z"/>
+        <path d="M0-3C-6-9-8-16-3-19C2-21 6-16 5-11C12-15 17-9 13-4C18 1 14 7 9 6C9 13 2 15-2 9C-8 14-14 9-10 4C-16 0-13-6-7-6Z" fill="#b8b6b1" fill-opacity=".28" stroke-width="1"/>
       </g>
-      <circle r="8" fill="#050308" stroke="none"/>
-      <circle r="3" fill="#b9a9c2" fill-opacity=".7" stroke="none"/>
-      <g fill="#050308" stroke="none">
-        <circle cy="-12" r="1.7"/>
-        <circle cy="12" r="1.7"/>
-        <circle cx="-12" r="1.7"/>
-        <circle cx="12" r="1.7"/>
+      <circle r="4.3" fill="#08060b"/>
+      <circle r="1.5" fill="#f1f0ed" stroke="none"/>
+      <g fill="#f1f0ed" stroke="none" opacity=".8">
+        <circle cx="-10" cy="-19" r="1.3"/>
+        <circle cx="12" cy="-12" r="1.3"/>
+        <circle cx="19" cy="7" r="1.3"/>
+        <circle cx="-14" cy="10" r="1.3"/>
       </g>
     </g>
-    <g id="vine" fill="none" stroke="#050308" stroke-linecap="round">
-      <path d="M-82 0C-58-35-35-35 0 0S58 35 82 0" stroke-opacity=".88" stroke-width="2"/>
-      <path d="M-68-8C-54-25-47-24-40-18C-47-14-55-12-68-8ZM-31 13C-17-5-8-6 0 0C-11 5-19 10-31 13ZM29-13C43 5 54 7 63 0C52-6 42-9 29-13Z" fill="#050308" fill-opacity=".78" stroke-width="1.3"/>
-      <path d="M-79 0c-14-15-23-8-17 1c5 7 13 3 12-2c-1-5-7-5-8-1m167 2c14 15 23 8 17-1c-5-7-13-3-12 2c1 5 7 5 8 1" stroke-width="1.8"/>
-      <circle cx="-82" r="2.5" fill="#050308"/>
-      <circle cx="82" r="2.5" fill="#050308"/>
+    <g id="sprig" fill="none" stroke="#08060b" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-92 4C-75-18-57-14-44 3S-15 26 0 3S30-20 45 1S75 19 92-4" stroke-width="2.2"/>
+      <path d="M-71-9C-74-29-58-39-45-28C-50-16-59-10-71-9ZM-37 12C-39 33-22 41-10 29C-15 17-25 11-37 12ZM12-12C14-33 32-37 42-22C35-12 25-8 12-12ZM53 11C56 29 74 34 83 19C76 10 66 8 53 11Z" fill="#08060b" fill-opacity=".72" stroke-width="1.3"/>
+      <path d="M-67-11C-61-18-55-23-47-27M-34 14C-27 20-20 25-14 29M17-13C25-17 33-20 39-23M58 12C66 15 73 18 79 21" stroke="#c0bfbc" stroke-opacity=".38" stroke-width=".9"/>
+      <use href="#leaf" transform="translate(-60 11) rotate(-35) scale(.66)"/>
+      <use href="#leaf" transform="translate(-3 -2) rotate(145) scale(.65)"/>
+      <use href="#leaf" transform="translate(42 10) rotate(-35) scale(.66)"/>
+      <path d="M-92 4c-12-12-21-3-14 5c5 6 13 1 10-4m188-9c12 12 21 3 14-5c-5-6-13-1-10 4" stroke-width="1.7"/>
     </g>
-    <pattern id="lace" width="180" height="180" patternUnits="userSpaceOnUse">
-      <rect width="180" height="180" fill="url(#net)"/>
-      <use href="#vine" x="90" y="0"/>
-      <use href="#vine" x="90" y="180"/>
-      <use href="#vine" x="0" y="90" transform="rotate(90 0 90)"/>
-      <use href="#vine" x="180" y="90" transform="rotate(90 180 90)"/>
-      <use href="#flower" x="90" y="90"/>
-      <use href="#flower" x="0" y="0"/>
-      <use href="#flower" x="180" y="0"/>
-      <use href="#flower" x="0" y="180"/>
-      <use href="#flower" x="180" y="180"/>
-      <path d="M0 35C20 15 40 15 60 35S100 55 120 35S160 15 180 35M0 145C20 125 40 125 60 145S100 165 120 145S160 125 180 145M35 0C15 20 15 40 35 60S55 100 35 120S15 160 35 180M145 0C125 20 125 40 145 60S165 100 145 120S125 160 145 180" fill="none" stroke="#050308" stroke-opacity=".78" stroke-width="2"/>
-      <path d="M10 90c10-18 25-18 30 0c-5 18-20 18-30 0Zm130 0c10-18 25-18 30 0c-5 18-20 18-30 0ZM90 10c-18 10-18 25 0 30c18-5 18-20 0-30Zm0 130c-18 10-18 25 0 30c18-5 18-20 0-30Z" fill="#050308" fill-opacity=".84" stroke="#050308" stroke-width="1.5"/>
+    <pattern id="lace" width="360" height="360" patternUnits="userSpaceOnUse">
+      <rect width="360" height="360" fill="url(#net)"/>
+      <g fill="none" stroke="#08060b" stroke-linecap="round">
+        <path d="M0 90C34 50 65 50 90 90S145 130 180 90S235 50 270 90S325 130 360 90M0 270C34 230 65 230 90 270S145 310 180 270S235 230 270 270S325 310 360 270" stroke-opacity=".82" stroke-width="2.1"/>
+        <path d="M90 0C50 34 50 65 90 90S130 145 90 180S50 235 90 270S130 325 90 360M270 0C230 34 230 65 270 90S310 145 270 180S230 235 270 270S310 325 270 360" stroke-opacity=".82" stroke-width="2.1"/>
+        <path d="M0 180C27 153 44 153 61 180S95 207 120 180S154 153 180 180S214 207 240 180S274 153 300 180S334 207 360 180M180 0C153 27 153 44 180 61S207 95 180 120S153 154 180 180S207 214 180 240S153 274 180 300S207 334 180 360" stroke-opacity=".64" stroke-width="1.4"/>
+      </g>
+      <use href="#sprig" x="180" y="0"/>
+      <use href="#sprig" x="180" y="180" transform="rotate(180 180 180)"/>
+      <use href="#sprig" x="0" y="180" transform="rotate(-90 0 180)"/>
+      <use href="#sprig" x="360" y="180" transform="rotate(90 360 180)"/>
+      <use href="#blossom" x="90" y="90"/>
+      <use href="#blossom" x="270" y="90" transform="rotate(18 270 90)"/>
+      <use href="#blossom" x="90" y="270" transform="rotate(-18 90 270)"/>
+      <use href="#blossom" x="270" y="270"/>
+      <use href="#blossom" transform="translate(180 0) scale(.62)"/>
+      <use href="#blossom" transform="translate(180 180) scale(.62)"/>
+      <use href="#blossom" transform="translate(180 360) scale(.62)"/>
+      <use href="#blossom" transform="translate(0 180) scale(.62)"/>
+      <use href="#blossom" transform="translate(360 180) scale(.62)"/>
+      <use href="#leaf" transform="translate(46 46) rotate(-35) scale(.85)"/>
+      <use href="#leaf" transform="translate(314 46) rotate(35) scale(.85)"/>
+      <use href="#leaf" transform="translate(46 314) rotate(-145) scale(.85)"/>
+      <use href="#leaf" transform="translate(314 314) rotate(145) scale(.85)"/>
+      <g fill="#08060b">
+        <circle cx="180" cy="24" r="2.3"/>
+        <circle cx="180" cy="336" r="2.3"/>
+        <circle cx="24" cy="180" r="2.3"/>
+        <circle cx="336" cy="180" r="2.3"/>
+      </g>
     </pattern>
   </defs>
   <rect width="360" height="360" fill="url(#lace)"/>

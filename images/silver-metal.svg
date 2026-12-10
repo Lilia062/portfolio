@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="steel" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#7e8285"/>
+      <stop offset=".16" stop-color="#f4f5f6"/>
+      <stop offset=".3" stop-color="#a4a8ab"/>
+      <stop offset=".46" stop-color="#e4e6e8"/>
+      <stop offset=".62" stop-color="#777b7e"/>
+      <stop offset=".79" stop-color="#dfe1e2"/>
+      <stop offset="1" stop-color="#85898c"/>
+    </linearGradient>
+    <radialGradient id="softbox" cx=".28" cy=".12" r=".82">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset=".23" stop-color="#fff" stop-opacity=".46"/>
+      <stop offset=".62" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#25292c" stop-opacity=".24"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1=".1" x2="1" y2=".84">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#fff" stop-opacity=".04"/>
+      <stop offset=".4" stop-color="#fff" stop-opacity=".68"/>
+      <stop offset=".44" stop-color="#fff" stop-opacity=".92"/>
+      <stop offset=".49" stop-color="#fff" stop-opacity=".18"/>
+      <stop offset=".7" stop-color="#fff" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2=".4">
+      <stop offset="0" stop-color="#25292c" stop-opacity=".32"/>
+      <stop offset=".22" stop-color="#25292c" stop-opacity="0"/>
+      <stop offset=".75" stop-color="#25292c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#25292c" stop-opacity=".27"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-.2" y="-.2" width="1.4" height="1.4">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#steel)"/>
+  <rect width="1600" height="900" fill="url(#softbox)"/>
+  <rect width="1600" height="900" fill="url(#shade)"/>
+  <path d="M-120 590 C190 330 410 210 700 130 C950 60 1180 70 1720 210 L1720 360 C1270 210 1030 230 760 305 C460 390 210 560 -120 770Z" fill="url(#gloss)" filter="url(#soft-glow)" opacity=".72"/>
+  <path d="M-80 530 C250 290 470 190 720 125 C1000 55 1240 85 1690 205" fill="none" stroke="#fff" stroke-opacity=".82" stroke-width="8" filter="url(#soft-glow)"/>
+  <path d="M-70 540 C260 300 470 200 720 135 C1000 65 1240 95 1680 215" fill="none" stroke="#fff" stroke-opacity=".46" stroke-width="2"/>
+  <path d="M-100 685 C230 455 460 355 730 285 C1010 210 1260 230 1700 365" fill="none" stroke="#3c4145" stroke-opacity=".22" stroke-width="34" filter="url(#soft-glow)"/>
+</svg>
